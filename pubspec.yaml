@@ -4,7 +4,13 @@ description: Flutter Social Media Mobile Application
 version: 1.0.0+1
 
 environment:
-  sdk: '>=3.0.0 <4.0.0'
+  # Dart 3.14.0 or newer, below 4.0.0. The lower bound also sets the
+  # language version (which Dart features and rules apply to this code):
+  # the version this app is developed and tested with (Flutter 3.50).
+  sdk: ^3.14.0
+  # Flutter 3.50.0 or newer (no upper bound, as is customary). Stage 0
+  # migrated the iOS project for Flutter 3.50 (Swift Package Manager, UIScene).
+  flutter: ">=3.50.0"
 
 dependencies:
   flutter:
